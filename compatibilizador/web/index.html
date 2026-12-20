@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Plataforma 1 · Agente Compatibilizador</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <div class="marca">
+    <span class="signo" aria-hidden="true">≠</span>
+    <div><strong>Agente Compatibilizador · Plataforma 1</strong><span id="obra"></span></div>
+  </div>
+  <nav aria-label="Secciones">
+    <button type="button" data-vista="inicio">Inicio</button>
+    <button type="button" data-vista="buscar">Buscar</button>
+    <button type="button" data-vista="agente">Agente</button>
+    <button type="button" data-vista="bandeja">Hallazgos <span id="cuenta" class="globo"></span></button>
+    <button type="button" data-vista="oferta">Oferta</button>
+    <button type="button" data-vista="consultas">Consultas</button>
+    <button type="button" data-vista="proyectos">Proyectos</button>
+  </nav>
+</header>
+<main id="lienzo" tabindex="-1"></main>
+<footer class="pie"><p>Cada hallazgo muestra el texto literal del documento, su página y el recorte donde aparece. Lo que no se puede verificar en el documento no se muestra. Nada se envía sin aprobación de una persona.</p><p>Proyecto independiente de un equipo participante. No es un sitio oficial de la Cámara Chilena de la Construcción ni de Mercado Público.</p></footer>
+<script src="borrador.js"></script>
+<script src="inicio.js"></script>
+<script src="marcador.js"></script>
+<script src="buscar.js"></script>
+<script src="agente.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

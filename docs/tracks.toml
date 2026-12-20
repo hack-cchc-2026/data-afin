@@ -1,0 +1,111 @@
+# Propiedad de rutas por track. Es la fuente de verdad que usa scripts/chequeo_rutas.py.
+# Una rama solo puede tocar las rutas de su track. Todo lo demás es del integrador.
+# Los patrones usan comodines de shell; "*" también cruza carpetas.
+
+[integrador]
+# Solo se modifican en master, de a un cambio a la vez.
+rutas = [
+  "pyproject.toml",
+  "uv.lock",
+  ".gitignore",
+  ".python-version",
+  "README.md",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "docs/plan.md",
+  "docs/tracks.toml",
+  "scripts/*",
+  "src/licitaciones_mpub/__init__.py",
+]
+
+[tracks.T00]
+rama = "base/contratos"
+rutas = [
+  "src/licitaciones_mpub/modelos.py",
+  "src/licitaciones_mpub/config.py",
+  "src/licitaciones_mpub/*/__init__.py",
+  "tests/conftest.py",
+  "tests/t00/*",
+  "docs/tracks/T00.md",
+]
+
+[tracks.T01]
+rama = "ingesta/ficha-y-adjuntos"
+rutas = [
+  "src/licitaciones_mpub/mercado_publico/*",
+  "src/licitaciones_mpub/ingesta/*",
+  "tests/t01/*",
+  "docs/tracks/T01.md",
+]
+
+[tracks.T02]
+rama = "monitoreo/licitaciones-nuevas"
+rutas = ["src/licitaciones_mpub/monitoreo/*", "tests/t02/*", "docs/tracks/T02.md"]
+
+[tracks.T03]
+rama = "extraccion/documentos"
+rutas = ["src/licitaciones_mpub/extraccion/*", "tests/t03/*", "docs/tracks/T03.md"]
+
+[tracks.T04]
+rama = "citas/verificador"
+rutas = ["src/licitaciones_mpub/citas/*", "tests/t04/*", "docs/tracks/T04.md"]
+
+[tracks.T05]
+rama = "analisis/bases-administrativas"
+rutas = [
+  "src/licitaciones_mpub/analisis/bases_administrativas/*",
+  "tests/t05/*",
+  "docs/tracks/T05.md",
+]
+
+[tracks.T06]
+rama = "analisis/especificaciones-tecnicas"
+rutas = [
+  "src/licitaciones_mpub/analisis/especificaciones_tecnicas/*",
+  "tests/t06/*",
+  "docs/tracks/T06.md",
+]
+
+[tracks.T07]
+rama = "cruce/especificaciones-presupuesto"
+rutas = ["src/licitaciones_mpub/cruce/*", "tests/t07/*", "docs/tracks/T07.md"]
+
+[tracks.T08]
+rama = "riesgo/economico"
+rutas = ["src/licitaciones_mpub/riesgo/*", "tests/t08/*", "docs/tracks/T08.md"]
+
+[tracks.T09]
+rama = "analisis/prelacion-contractual"
+rutas = [
+  "src/licitaciones_mpub/analisis/prelacion/*",
+  "tests/t09/*",
+  "docs/tracks/T09.md",
+]
+
+[tracks.T10]
+rama = "consultas/foro"
+rutas = ["src/licitaciones_mpub/consultas/*", "tests/t10/*", "docs/tracks/T10.md"]
+
+[tracks.T11]
+rama = "plazos/alertas"
+rutas = ["src/licitaciones_mpub/alertas/*", "tests/t11/*", "docs/tracks/T11.md"]
+
+[tracks.T12]
+rama = "orquestacion/informe"
+rutas = [
+  "src/licitaciones_mpub/flujo/*",
+  "src/licitaciones_mpub/informe/*",
+  "tests/t12/*",
+  "docs/tracks/T12.md",
+]
+
+[tracks.T13]
+rama = "base/cliente-llm"
+rutas = ["src/licitaciones_mpub/llm/*", "tests/t13/*", "docs/tracks/T13.md"]
+
+[tracks.T14]
+rama = "demo/app-web"
+# Retirado: lo reemplaza la aplicación (compatibilizador/), que es del integrador.
+rutas = [
+  "docs/tracks/T14.md",
+]
